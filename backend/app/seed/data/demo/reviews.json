@@ -1,0 +1,58 @@
+[
+  {
+    "reply": "Congratulations Sneha! All the best for Tier 2.",
+    "moderatedBy": "Anita Rao",
+    "promoted": false,
+    "id": "rev_1",
+    "courseId": "crs_ssc_cgl",
+    "courseTitle": "SSC CGL 2027 — Complete Course",
+    "userId": "usr_1001",
+    "userName": "Sneha I.",
+    "rating": 5,
+    "text": "The quant shortcuts and the weekly mock tests made a huge difference. I improved my Tier 1 score by 30 marks.",
+    "status": "approved",
+    "createdAt": "2026-10-02T10:00:00.000Z"
+  },
+  {
+    "reply": null,
+    "moderatedBy": "Anita Rao",
+    "promoted": false,
+    "id": "rev_2",
+    "courseId": "crs_ssc_cgl",
+    "courseTitle": "SSC CGL 2027 — Complete Course",
+    "userId": "usr_1004",
+    "userName": "Rohit G.",
+    "rating": 4,
+    "text": "Very clear English and GK sessions. I wish there were more previous-year papers, but overall excellent value.",
+    "status": "approved",
+    "createdAt": "2026-11-11T08:30:00.000Z"
+  },
+  {
+    "reply": null,
+    "moderatedBy": null,
+    "promoted": false,
+    "id": "rev_3",
+    "courseId": "crs_banking_po",
+    "courseTitle": "Banking PO — Prelims + Mains",
+    "userId": "usr_1002",
+    "userName": "Arjun N.",
+    "rating": 5,
+    "text": "DI caselets finally make sense. The sectional tests felt exactly like the real exam.",
+    "status": "pending",
+    "createdAt": "2026-12-07T18:00:00.000Z"
+  },
+  {
+    "reply": null,
+    "moderatedBy": null,
+    "promoted": false,
+    "id": "rev_4",
+    "courseId": "crs_python",
+    "courseTitle": "Python for Absolute Beginners",
+    "userId": "usr_1002",
+    "userName": "Arjun N.",
+    "rating": 2,
+    "text": "Too fast for me in the second module, I had to watch lessons many times to follow along.",
+    "status": "pending",
+    "createdAt": "2026-12-08T09:15:00.000Z"
+  }
+]

@@ -1,0 +1,1241 @@
+[
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_ssc_cgl",
+    "slug": "ssc-cgl-complete-2027",
+    "path": "/sec_courses/crs_ssc_cgl/",
+    "title": "SSC CGL 2027 — Complete Course",
+    "subtitle": "Tier 1 and Tier 2 preparation with 400+ video lessons, notes and full mock tests.",
+    "description": [
+      "A complete, structured path to the SSC Combined Graduate Level exam. Every topic of the official syllabus is covered from the basics, with shortcut methods for speed.",
+      "Each module ends with practice sets and downloadable-free notes you can read in the secure viewer. Weekly live doubt sessions are recorded and added to the course."
+    ],
+    "categoryId": "cat_govt",
+    "visibility": "paid",
+    "level": "intermediate",
+    "instructor": {
+      "name": "Vikram Singh",
+      "title": "SSC mentor, 9 years",
+      "bio": "Has guided 12,000+ aspirants; former SSC CGL selectee (AIR 214)."
+    },
+    "outcomes": [
+      "Cover the full Tier 1 and Tier 2 syllabus",
+      "Solve quant questions in under 40 seconds with shortcuts",
+      "Build vocabulary and grammar for the English section",
+      "Practise with 20 full-length mock tests"
+    ],
+    "modules": [
+      {
+        "id": "ssc_m1",
+        "title": "Getting started",
+        "lessons": [
+          {
+            "id": "ssc_m1_l1",
+            "title": "How the SSC CGL exam works",
+            "kind": "video",
+            "isPreview": true,
+            "durationMin": 12,
+            "file": {
+              "mediaId": "med_ssc_m1_l1",
+              "name": "how-the-ssc-cgl-exam-works.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 108000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m1_l2",
+            "title": "Study plan for 6 months",
+            "kind": "pdf",
+            "isPreview": true,
+            "pages": 8,
+            "file": {
+              "mediaId": "med_ssc_m1_l2",
+              "name": "study-plan-for-6-months.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 1440000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "ssc_m2",
+        "title": "Quantitative aptitude",
+        "lessons": [
+          {
+            "id": "ssc_m2_l1",
+            "title": "Percentages — concepts & shortcuts",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 48,
+            "file": {
+              "mediaId": "med_ssc_m2_l1",
+              "name": "percentages-concepts-shortcuts.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 432000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m2_l2",
+            "title": "Profit, loss and discount",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 52,
+            "file": {
+              "mediaId": "med_ssc_m2_l2",
+              "name": "profit-loss-and-discount.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 468000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m2_l3",
+            "title": "Time & work",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 45,
+            "file": {
+              "mediaId": "med_ssc_m2_l3",
+              "name": "time-work.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 405000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m2_l4",
+            "title": "Quant formula sheet",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 24,
+            "file": {
+              "mediaId": "med_ssc_m2_l4",
+              "name": "quant-formula-sheet.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 4320000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "ssc_m3",
+        "title": "English language",
+        "lessons": [
+          {
+            "id": "ssc_m3_l1",
+            "title": "Reading comprehension strategy",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 38,
+            "file": {
+              "mediaId": "med_ssc_m3_l1",
+              "name": "reading-comprehension-strategy.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 342000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m3_l2",
+            "title": "Error spotting",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 41,
+            "file": {
+              "mediaId": "med_ssc_m3_l2",
+              "name": "error-spotting.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 369000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m3_l3",
+            "title": "500 must-know words",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 36,
+            "file": {
+              "mediaId": "med_ssc_m3_l3",
+              "name": "500-must-know-words.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 6480000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "ssc_m4",
+        "title": "General awareness",
+        "lessons": [
+          {
+            "id": "ssc_m4_l1",
+            "title": "Static GK in one shot",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 95,
+            "file": {
+              "mediaId": "med_ssc_m4_l1",
+              "name": "static-gk-in-one-shot.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 855000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ssc_m4_l2",
+            "title": "Indian polity summary",
+            "kind": "article",
+            "isPreview": false,
+            "durationMin": 20,
+            "file": null,
+            "text": "Indian polity summary: the key ideas in one place, written for quick revision before the exam.\n\nRead it once slowly, then come back to the summary points the week before your exam. Each point links to the lesson where it is explained in detail.\n\nTip: make your own one-line note for every paragraph. Writing it in your words is what makes it stick."
+          }
+        ]
+      }
+    ],
+    "rating": 4.8,
+    "ratingCount": 2140,
+    "learnersCount": 18450,
+    "isFeatured": true,
+    "publishedAt": "2026-04-10T04:30:00.000Z",
+    "updatedAt": "2026-11-25T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_banking_po",
+    "slug": "banking-po-prelims-mains",
+    "path": "/sec_courses/crs_banking_po/",
+    "title": "Banking PO — Prelims + Mains",
+    "subtitle": "IBPS and SBI PO preparation with sectional tests and interview guidance.",
+    "description": [
+      "Prepare for IBPS PO and SBI PO with one course. Prelims speed-building first, then mains-level data interpretation, descriptive writing and banking awareness."
+    ],
+    "categoryId": "cat_banking",
+    "visibility": "paid",
+    "level": "intermediate",
+    "instructor": {
+      "name": "Meera Iyer",
+      "title": "Former bank PO",
+      "bio": "Cleared SBI PO 2018; teaches DI and banking awareness."
+    },
+    "outcomes": [
+      "Master data interpretation sets",
+      "Write descriptive essays and letters",
+      "Learn banking and financial awareness",
+      "Prepare for the interview round"
+    ],
+    "modules": [
+      {
+        "id": "bank_m1",
+        "title": "Orientation",
+        "lessons": [
+          {
+            "id": "bank_m1_l1",
+            "title": "IBPS vs SBI PO — what changes",
+            "kind": "video",
+            "isPreview": true,
+            "durationMin": 15,
+            "file": {
+              "mediaId": "med_bank_m1_l1",
+              "name": "ibps-vs-sbi-po-what-changes.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 135000000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "bank_m2",
+        "title": "Reasoning & puzzles",
+        "lessons": [
+          {
+            "id": "bank_m2_l1",
+            "title": "Seating arrangement puzzles",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 55,
+            "file": {
+              "mediaId": "med_bank_m2_l1",
+              "name": "seating-arrangement-puzzles.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 495000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "bank_m2_l2",
+            "title": "Syllogisms made simple",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 40,
+            "file": {
+              "mediaId": "med_bank_m2_l2",
+              "name": "syllogisms-made-simple.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 360000000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "bank_m3",
+        "title": "Data interpretation",
+        "lessons": [
+          {
+            "id": "bank_m3_l1",
+            "title": "Tables and bar graphs",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 50,
+            "file": {
+              "mediaId": "med_bank_m3_l1",
+              "name": "tables-and-bar-graphs.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 450000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "bank_m3_l2",
+            "title": "Caselets",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 47,
+            "file": {
+              "mediaId": "med_bank_m3_l2",
+              "name": "caselets.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 423000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "bank_m3_l3",
+            "title": "DI practice book",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 60,
+            "file": {
+              "mediaId": "med_bank_m3_l3",
+              "name": "di-practice-book.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 10800000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "bank_m4",
+        "title": "Banking awareness",
+        "lessons": [
+          {
+            "id": "bank_m4_l1",
+            "title": "RBI and monetary policy",
+            "kind": "article",
+            "isPreview": false,
+            "durationMin": 25,
+            "file": null,
+            "text": "RBI and monetary policy: the key ideas in one place, written for quick revision before the exam.\n\nRead it once slowly, then come back to the summary points the week before your exam. Each point links to the lesson where it is explained in detail.\n\nTip: make your own one-line note for every paragraph. Writing it in your words is what makes it stick."
+          },
+          {
+            "id": "bank_m4_l2",
+            "title": "Banking terms glossary",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 18,
+            "file": {
+              "mediaId": "med_bank_m4_l2",
+              "name": "banking-terms-glossary.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 3240000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.6,
+    "ratingCount": 980,
+    "learnersCount": 7320,
+    "isFeatured": true,
+    "publishedAt": "2026-05-02T04:30:00.000Z",
+    "updatedAt": "2026-11-18T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_reasoning",
+    "slug": "logical-reasoning-masterclass",
+    "path": "/sec_courses/crs_reasoning/",
+    "title": "Logical Reasoning Masterclass",
+    "subtitle": "Every reasoning topic asked in SSC, banking and railway exams.",
+    "description": [
+      "Topic-wise reasoning from coding-decoding to advanced puzzles, with a method for every question type."
+    ],
+    "categoryId": "cat_govt",
+    "visibility": "paid",
+    "level": "beginner",
+    "instructor": {
+      "name": "Vikram Singh",
+      "title": "SSC mentor, 9 years",
+      "bio": "Has guided 12,000+ aspirants."
+    },
+    "outcomes": [
+      "Solve coding-decoding quickly",
+      "Crack blood relations and directions",
+      "Handle puzzles calmly"
+    ],
+    "modules": [
+      {
+        "id": "rsn_m1",
+        "title": "Verbal reasoning",
+        "lessons": [
+          {
+            "id": "rsn_m1_l1",
+            "title": "Coding-decoding",
+            "kind": "video",
+            "isPreview": true,
+            "durationMin": 35,
+            "file": {
+              "mediaId": "med_rsn_m1_l1",
+              "name": "coding-decoding.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 315000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "rsn_m1_l2",
+            "title": "Blood relations",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 30,
+            "file": {
+              "mediaId": "med_rsn_m1_l2",
+              "name": "blood-relations.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 270000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "rsn_m1_l3",
+            "title": "Direction sense",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 28,
+            "file": {
+              "mediaId": "med_rsn_m1_l3",
+              "name": "direction-sense.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 252000000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "rsn_m2",
+        "title": "Non-verbal reasoning",
+        "lessons": [
+          {
+            "id": "rsn_m2_l1",
+            "title": "Mirror and water images",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 22,
+            "file": {
+              "mediaId": "med_rsn_m2_l1",
+              "name": "mirror-and-water-images.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 198000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "rsn_m2_l2",
+            "title": "Practice set",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 30,
+            "file": {
+              "mediaId": "med_rsn_m2_l2",
+              "name": "practice-set.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 5400000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.7,
+    "ratingCount": 640,
+    "learnersCount": 5210,
+    "isFeatured": false,
+    "publishedAt": "2026-06-20T04:30:00.000Z",
+    "updatedAt": "2026-10-30T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English",
+    "imageUrl": null,
+    "id": "crs_spoken_english",
+    "slug": "spoken-english-confidence",
+    "path": "/sec_courses/crs_spoken_english/",
+    "title": "Spoken English with Confidence",
+    "subtitle": "Speak fluently in daily life, interviews and the workplace.",
+    "description": [
+      "Short daily lessons, real conversations and pronunciation drills designed for Indian learners."
+    ],
+    "categoryId": "cat_skills",
+    "visibility": "paid",
+    "level": "beginner",
+    "instructor": {
+      "name": "Sarah Thomas",
+      "title": "Communication coach",
+      "bio": "CELTA-certified trainer with 11 years of corporate training."
+    },
+    "outcomes": [
+      "Speak without translating in your head",
+      "Introduce yourself in interviews",
+      "Fix common pronunciation errors"
+    ],
+    "modules": [
+      {
+        "id": "eng_m1",
+        "title": "Foundations",
+        "lessons": [
+          {
+            "id": "eng_m1_l1",
+            "title": "Why you hesitate — and how to stop",
+            "kind": "video",
+            "isPreview": true,
+            "durationMin": 14,
+            "file": {
+              "mediaId": "med_eng_m1_l1",
+              "name": "why-you-hesitate-and-how-to-stop.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 126000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "eng_m1_l2",
+            "title": "Daily speaking routine",
+            "kind": "article",
+            "isPreview": false,
+            "durationMin": 10,
+            "file": null,
+            "text": "Daily speaking routine: the key ideas in one place, written for quick revision before the exam.\n\nRead it once slowly, then come back to the summary points the week before your exam. Each point links to the lesson where it is explained in detail.\n\nTip: make your own one-line note for every paragraph. Writing it in your words is what makes it stick."
+          }
+        ]
+      },
+      {
+        "id": "eng_m2",
+        "title": "Real conversations",
+        "lessons": [
+          {
+            "id": "eng_m2_l1",
+            "title": "Small talk at work",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 25,
+            "file": {
+              "mediaId": "med_eng_m2_l1",
+              "name": "small-talk-at-work.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 225000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "eng_m2_l2",
+            "title": "Phone and video calls",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 22,
+            "file": {
+              "mediaId": "med_eng_m2_l2",
+              "name": "phone-and-video-calls.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 198000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "eng_m2_l3",
+            "title": "Interview answers that work",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 35,
+            "file": {
+              "mediaId": "med_eng_m2_l3",
+              "name": "interview-answers-that-work.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 315000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "ratingCount": 1210,
+    "learnersCount": 9860,
+    "isFeatured": true,
+    "publishedAt": "2026-03-15T04:30:00.000Z",
+    "updatedAt": "2026-09-12T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English",
+    "imageUrl": null,
+    "id": "crs_python",
+    "slug": "python-for-absolute-beginners",
+    "path": "/sec_courses/crs_python/",
+    "title": "Python for Absolute Beginners",
+    "subtitle": "Learn programming from zero and build five small projects.",
+    "description": [
+      "No prior coding needed. Install Python, learn the fundamentals and finish with projects you can show."
+    ],
+    "categoryId": "cat_tech",
+    "visibility": "paid",
+    "level": "beginner",
+    "instructor": {
+      "name": "Arjun Mehta",
+      "title": "Software engineer",
+      "bio": "Backend engineer and part-time teacher."
+    },
+    "outcomes": [
+      "Write Python programs confidently",
+      "Understand data types, loops and functions",
+      "Build five projects"
+    ],
+    "modules": [
+      {
+        "id": "py_m1",
+        "title": "Setup",
+        "lessons": [
+          {
+            "id": "py_m1_l1",
+            "title": "Installing Python and VS Code",
+            "kind": "video",
+            "isPreview": true,
+            "durationMin": 18,
+            "file": {
+              "mediaId": "med_py_m1_l1",
+              "name": "installing-python-and-vs-code.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 162000000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "py_m2",
+        "title": "Fundamentals",
+        "lessons": [
+          {
+            "id": "py_m2_l1",
+            "title": "Variables and data types",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 32,
+            "file": {
+              "mediaId": "med_py_m2_l1",
+              "name": "variables-and-data-types.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 288000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "py_m2_l2",
+            "title": "Loops and conditions",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 40,
+            "file": {
+              "mediaId": "med_py_m2_l2",
+              "name": "loops-and-conditions.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 360000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "py_m2_l3",
+            "title": "Functions",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 36,
+            "file": {
+              "mediaId": "med_py_m2_l3",
+              "name": "functions.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 324000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "py_m2_l4",
+            "title": "Cheat sheet",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 6,
+            "file": {
+              "mediaId": "med_py_m2_l4",
+              "name": "cheat-sheet.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 1080000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "py_m3",
+        "title": "Projects",
+        "lessons": [
+          {
+            "id": "py_m3_l1",
+            "title": "Expense tracker",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 55,
+            "file": {
+              "mediaId": "med_py_m3_l1",
+              "name": "expense-tracker.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 495000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "py_m3_l2",
+            "title": "Quiz game",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 48,
+            "file": {
+              "mediaId": "med_py_m3_l2",
+              "name": "quiz-game.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 432000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.9,
+    "ratingCount": 430,
+    "learnersCount": 3120,
+    "isFeatured": true,
+    "publishedAt": "2026-10-28T04:30:00.000Z",
+    "updatedAt": "2026-11-29T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_current_affairs",
+    "slug": "current-affairs-monthly",
+    "path": "/sec_courses/crs_current_affairs/",
+    "title": "Current Affairs — Monthly Digest",
+    "subtitle": "Free monthly summary of national and international news for exams.",
+    "description": [
+      "A free course updated every month. Download the PDFs, print them and revise anywhere."
+    ],
+    "categoryId": "cat_govt",
+    "visibility": "public",
+    "level": "beginner",
+    "instructor": {
+      "name": "Editorial team",
+      "title": "Content team",
+      "bio": "Our in-house editors."
+    },
+    "outcomes": [
+      "Stay updated in 30 minutes a month",
+      "Revise with one-page summaries"
+    ],
+    "modules": [
+      {
+        "id": "ca_m1",
+        "title": "November 2026",
+        "lessons": [
+          {
+            "id": "ca_m1_l1",
+            "title": "National news roundup",
+            "kind": "article",
+            "isPreview": false,
+            "durationMin": 15,
+            "file": null,
+            "text": "National news roundup: the key ideas in one place, written for quick revision before the exam.\n\nRead it once slowly, then come back to the summary points the week before your exam. Each point links to the lesson where it is explained in detail.\n\nTip: make your own one-line note for every paragraph. Writing it in your words is what makes it stick."
+          },
+          {
+            "id": "ca_m1_l2",
+            "title": "One-page summary",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 2,
+            "file": {
+              "mediaId": "med_ca_m1_l2",
+              "name": "one-page-summary.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 360000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ca_m1_l3",
+            "title": "Monthly quiz (50 questions)",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 8,
+            "file": {
+              "mediaId": "med_ca_m1_l3",
+              "name": "monthly-quiz-50-questions.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 1440000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "ca_m2",
+        "title": "October 2026",
+        "lessons": [
+          {
+            "id": "ca_m2_l1",
+            "title": "October digest",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 14,
+            "file": {
+              "mediaId": "med_ca_m2_l1",
+              "name": "october-digest.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 2520000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ca_m2_l2",
+            "title": "Maps and places in the news",
+            "kind": "image",
+            "isPreview": false,
+            "file": {
+              "mediaId": "med_ca_m2_l2",
+              "name": "maps-and-places-in-the-news.png",
+              "mimeType": "image/png",
+              "sizeBytes": 900000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "ca_m2_l3",
+            "title": "Audio recap for your commute",
+            "kind": "audio",
+            "isPreview": false,
+            "durationMin": 22,
+            "file": {
+              "mediaId": "med_ca_m2_l3",
+              "name": "audio-recap-for-your-commute.mp3",
+              "mimeType": "audio/mpeg",
+              "sizeBytes": 22000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.4,
+    "ratingCount": 3100,
+    "learnersCount": 41200,
+    "isFeatured": false,
+    "publishedAt": "2026-01-05T04:30:00.000Z",
+    "updatedAt": "2026-12-01T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_interview_basics",
+    "slug": "interview-basics",
+    "path": "/sec_courses/crs_interview_basics/",
+    "title": "Interview Basics",
+    "subtitle": "Free: prepare your introduction, resume and common answers.",
+    "description": [
+      "A short, free course on getting interview-ready. Download the resume template and the answer sheet and keep them."
+    ],
+    "categoryId": "cat_skills",
+    "visibility": "public",
+    "level": "beginner",
+    "instructor": {
+      "name": "Sarah Thomas",
+      "title": "Communication coach",
+      "bio": "CELTA-certified trainer."
+    },
+    "outcomes": [
+      "Answer \"Tell me about yourself\"",
+      "Prepare a one-page resume"
+    ],
+    "modules": [
+      {
+        "id": "int_m1",
+        "title": "Interview basics",
+        "lessons": [
+          {
+            "id": "int_m1_l1",
+            "title": "Your introduction",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 12,
+            "file": {
+              "mediaId": "med_int_m1_l1",
+              "name": "your-introduction.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 108000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "int_m1_l2",
+            "title": "Resume template",
+            "kind": "document",
+            "isPreview": false,
+            "pages": 2,
+            "file": {
+              "mediaId": "med_int_m1_l2",
+              "name": "resume-template.docx",
+              "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "sizeBytes": 120000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "int_m1_l3",
+            "title": "Top 25 answers sheet",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 6,
+            "file": {
+              "mediaId": "med_int_m1_l3",
+              "name": "top-25-answers-sheet.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 1080000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "int_m1_l4",
+            "title": "Mock interview audio",
+            "kind": "audio",
+            "isPreview": false,
+            "durationMin": 18,
+            "file": {
+              "mediaId": "med_int_m1_l4",
+              "name": "mock-interview-audio.mp3",
+              "mimeType": "audio/mpeg",
+              "sizeBytes": 18000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.3,
+    "ratingCount": 290,
+    "learnersCount": 6400,
+    "isFeatured": false,
+    "publishedAt": "2026-02-11T04:30:00.000Z",
+    "updatedAt": "2026-08-02T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_pyq_papers",
+    "slug": "previous-year-papers",
+    "path": "/sec_courses/crs_pyq_papers/",
+    "title": "Previous Year Papers — SSC & Banking",
+    "subtitle": "Free solved papers from the last five years, ready to download and print.",
+    "description": [
+      "Every paper comes with an answer key and short solutions. Download them, print them and practise under exam timing."
+    ],
+    "categoryId": "cat_govt",
+    "visibility": "public",
+    "level": "intermediate",
+    "instructor": {
+      "name": "Editorial team",
+      "title": "Content team",
+      "bio": "Our in-house editors."
+    },
+    "outcomes": [
+      "Know the real exam pattern",
+      "Practise with official questions"
+    ],
+    "modules": [
+      {
+        "id": "pyq_m1",
+        "title": "SSC CGL",
+        "lessons": [
+          {
+            "id": "pyq_m1_l1",
+            "title": "SSC CGL 2025 Tier 1 — solved",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 32,
+            "file": {
+              "mediaId": "med_pyq_m1_l1",
+              "name": "ssc-cgl-2025-tier-1-solved.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 5760000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "pyq_m1_l2",
+            "title": "SSC CGL 2024 Tier 1 — solved",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 30,
+            "file": {
+              "mediaId": "med_pyq_m1_l2",
+              "name": "ssc-cgl-2024-tier-1-solved.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 5400000,
+              "localUrl": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "pyq_m2",
+        "title": "Banking",
+        "lessons": [
+          {
+            "id": "pyq_m2_l1",
+            "title": "IBPS PO 2025 Prelims — solved",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 28,
+            "file": {
+              "mediaId": "med_pyq_m2_l1",
+              "name": "ibps-po-2025-prelims-solved.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 5040000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "pyq_m2_l2",
+            "title": "Answer-key spreadsheet",
+            "kind": "document",
+            "isPreview": false,
+            "pages": 4,
+            "file": {
+              "mediaId": "med_pyq_m2_l2",
+              "name": "answer-key-spreadsheet.docx",
+              "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "sizeBytes": 240000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "pyq_m2_l3",
+            "title": "All papers (zip)",
+            "kind": "file",
+            "isPreview": false,
+            "file": {
+              "mediaId": "med_pyq_m2_l3",
+              "name": "all-papers-zip.zip",
+              "mimeType": "application/zip",
+              "sizeBytes": 80000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.7,
+    "ratingCount": 1280,
+    "learnersCount": 22800,
+    "isFeatured": false,
+    "publishedAt": "2026-09-14T04:30:00.000Z",
+    "updatedAt": "2026-11-30T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "published",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_computer_basics",
+    "slug": "computer-basics-free",
+    "path": "/sec_courses/crs_computer_basics/",
+    "title": "Computer Basics for Exams",
+    "subtitle": "Free notes and short videos on the computer awareness section.",
+    "description": [
+      "Hardware, software, MS Office, internet and security — the topics asked in banking and state exams."
+    ],
+    "categoryId": "cat_tech",
+    "visibility": "public",
+    "level": "beginner",
+    "instructor": {
+      "name": "Arjun Nair",
+      "title": "Software engineer",
+      "bio": "Teaches programming to first-time learners."
+    },
+    "outcomes": [
+      "Score full marks in computer awareness",
+      "Use shortcuts in MS Office"
+    ],
+    "modules": [
+      {
+        "id": "cb_m1",
+        "title": "Essentials",
+        "lessons": [
+          {
+            "id": "cb_m1_l1",
+            "title": "Parts of a computer",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 14,
+            "file": {
+              "mediaId": "med_cb_m1_l1",
+              "name": "parts-of-a-computer.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 126000000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "cb_m1_l2",
+            "title": "Computer awareness notes",
+            "kind": "pdf",
+            "isPreview": false,
+            "pages": 22,
+            "file": {
+              "mediaId": "med_cb_m1_l2",
+              "name": "computer-awareness-notes.pdf",
+              "mimeType": "application/pdf",
+              "sizeBytes": 3960000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "cb_m1_l3",
+            "title": "Keyboard shortcuts poster",
+            "kind": "image",
+            "isPreview": false,
+            "file": {
+              "mediaId": "med_cb_m1_l3",
+              "name": "keyboard-shortcuts-poster.png",
+              "mimeType": "image/png",
+              "sizeBytes": 900000,
+              "localUrl": null
+            }
+          },
+          {
+            "id": "cb_m1_l4",
+            "title": "MS Office practice files",
+            "kind": "file",
+            "isPreview": false,
+            "file": {
+              "mediaId": "med_cb_m1_l4",
+              "name": "ms-office-practice-files.zip",
+              "mimeType": "application/zip",
+              "sizeBytes": 12000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "ratingCount": 640,
+    "learnersCount": 9100,
+    "isFeatured": false,
+    "publishedAt": "2026-08-21T04:30:00.000Z",
+    "updatedAt": "2026-11-10T04:30:00.000Z"
+  },
+  {
+    "sectionId": "sec_courses",
+    "status": "draft",
+    "language": "English & Hindi",
+    "imageUrl": null,
+    "id": "crs_upsc_prelims",
+    "slug": "upsc-prelims-2027",
+    "path": "/sec_courses/crs_upsc_prelims/",
+    "title": "UPSC Prelims 2027 (in preparation)",
+    "subtitle": "Draft course — visible to admins only until it is published.",
+    "description": [
+      "Being recorded. Hidden from learners."
+    ],
+    "categoryId": "cat_govt",
+    "visibility": "paid",
+    "level": "advanced",
+    "instructor": {
+      "name": "Editorial team",
+      "title": "Content team",
+      "bio": "Our in-house editors."
+    },
+    "outcomes": [
+      "Coming soon"
+    ],
+    "modules": [
+      {
+        "id": "upsc_m1",
+        "title": "Introduction",
+        "lessons": [
+          {
+            "id": "upsc_m1_l1",
+            "title": "Course overview",
+            "kind": "video",
+            "isPreview": false,
+            "durationMin": 10,
+            "file": {
+              "mediaId": "med_upsc_m1_l1",
+              "name": "course-overview.mp4",
+              "mimeType": "video/mp4",
+              "sizeBytes": 90000000,
+              "localUrl": null
+            }
+          }
+        ]
+      }
+    ],
+    "rating": 0,
+    "ratingCount": 0,
+    "learnersCount": 0,
+    "isFeatured": false,
+    "publishedAt": "2026-12-01T04:30:00.000Z",
+    "updatedAt": "2026-12-01T04:30:00.000Z"
+  }
+]

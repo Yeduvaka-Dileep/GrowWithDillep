@@ -1,0 +1,554 @@
+{
+  "brand": {
+    "name": "LearnSphere",
+    "tagline": "Learn. Prepare. Succeed.",
+    "logo": null,
+    "favicon": null
+  },
+  "theme": {
+    "preset": "royal_indigo"
+  },
+  "announcement": {
+    "id": "ann_2026_12",
+    "enabled": true,
+    "message": "December offer: up to 60% off every course plan.",
+    "link": {
+      "label": "See courses",
+      "to": "/courses"
+    }
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "to": "/"
+    },
+    {
+      "label": "Courses",
+      "to": "/courses"
+    },
+    {
+      "label": "Free resources",
+      "to": "/free-resources"
+    },
+    {
+      "label": "Exam calendar",
+      "to": "/exams"
+    },
+    {
+      "label": "Prompt studio",
+      "to": "/prompts"
+    },
+    {
+      "label": "My Library",
+      "to": "/library",
+      "audience": "members"
+    }
+  ],
+  "footer": {
+    "about": "Exam preparation and career skills, taught by experienced mentors. Watch online on any device.",
+    "contactEmail": "support@example.com",
+    "phone": "+91 80 4000 1234",
+    "whatsapp": "+91 98450 00000",
+    "address": "Bengaluru, Karnataka",
+    "social": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/@learnsphere"
+      },
+      {
+        "platform": "telegram",
+        "url": "https://t.me/learnsphere"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/learnsphere"
+      }
+    ],
+    "columns": [
+      {
+        "title": "Learn",
+        "links": [
+          {
+            "label": "Paid courses",
+            "to": "/courses"
+          },
+          {
+            "label": "Free resources",
+            "to": "/free-resources"
+          },
+          {
+            "label": "Exam calendar",
+            "to": "/exams"
+          },
+          {
+            "label": "Prompt studio",
+            "to": "/prompts"
+          },
+          {
+            "label": "Government exams",
+            "to": "/courses?category=cat_govt"
+          },
+          {
+            "label": "Banking",
+            "to": "/courses?category=cat_banking"
+          }
+        ]
+      },
+      {
+        "title": "Account",
+        "links": [
+          {
+            "label": "My Library",
+            "to": "/library",
+            "audience": "members"
+          },
+          {
+            "label": "Log in",
+            "to": "/login",
+            "audience": "guests"
+          },
+          {
+            "label": "Sign up",
+            "to": "/register",
+            "audience": "guests"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "label": "Terms of use",
+            "to": "/legal/terms"
+          },
+          {
+            "label": "Privacy policy",
+            "to": "/legal/privacy"
+          },
+          {
+            "label": "Refund policy",
+            "to": "/legal/refunds"
+          }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "title": "LearnSphere — SSC, Banking & career courses",
+    "description": "Structured video courses for SSC, banking and state exams, plus career skills. Learn on any device, pay only for the time you need.",
+    "shareImage": null
+  },
+  "popup": {
+    "id": "popup_welcome_2026",
+    "enabled": true,
+    "heading": "Welcome! 20% off your first course",
+    "body": "Create a free account and use this code on any plan.",
+    "couponCode": "WELCOME20",
+    "cta": {
+      "label": "Create free account",
+      "to": "/register"
+    },
+    "image": null,
+    "delaySec": 8,
+    "audience": {
+      "who": "guests",
+      "interests": []
+    }
+  },
+  "homepage": [
+    {
+      "id": "home_hero_govt",
+      "type": "hero",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": [
+          "cat_govt"
+        ]
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "eyebrow": "For government exam aspirants",
+      "heading": "Crack SSC, Railways and State exams",
+      "highlight": "with a clear daily plan.",
+      "subheading": "Full syllabus video lessons, shortcut tricks, notes and mock tests from mentors who cleared these exams.",
+      "primaryCta": {
+        "label": "See government exam courses",
+        "to": "/courses?category=cat_govt"
+      },
+      "primaryIcon": "courses",
+      "secondaryCta": {
+        "label": "Free current affairs",
+        "to": "/free-resources"
+      },
+      "secondaryIcon": "free",
+      "stats": [
+        {
+          "value": "18,000+",
+          "label": "SSC learners",
+          "icon": "learners"
+        },
+        {
+          "value": "1,240",
+          "label": "Selections in 2026",
+          "icon": "trophy"
+        },
+        {
+          "value": "4.8",
+          "label": "Course rating",
+          "icon": "star"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "home_hero",
+      "type": "hero",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "eyebrow": "Exams · Careers · Skills",
+      "heading": "Crack Exams &",
+      "highlight": "Grow Your Career.",
+      "subheading": "Latest exam updates, exam prep, study materials and career guidance — all in one place.",
+      "primaryCta": {
+        "label": "Explore Courses",
+        "to": "/courses"
+      },
+      "primaryIcon": "courses",
+      "secondaryCta": {
+        "label": "Free Resources",
+        "to": "/free-resources"
+      },
+      "secondaryIcon": "free",
+      "stats": [
+        {
+          "value": "36K+",
+          "label": "Followers",
+          "icon": "instagram"
+        },
+        {
+          "value": "3K+",
+          "label": "Subscribers",
+          "icon": "youtube"
+        },
+        {
+          "value": "10K+",
+          "label": "Members",
+          "icon": "telegram"
+        },
+        {
+          "value": "10K+",
+          "label": "Channel",
+          "icon": "whatsapp"
+        },
+        {
+          "value": "6K+",
+          "label": "Followers",
+          "icon": "facebook"
+        },
+        {
+          "value": "10K+",
+          "label": "Learners",
+          "icon": "learners"
+        }
+      ],
+      "image": null
+    },
+    {
+      "id": "home_promos",
+      "type": "promo_carousel",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Offers and new batches",
+      "autoplaySec": 6,
+      "slides": [
+        {
+          "id": "slide_ssc_sale",
+          "title": "SSC CGL 2027 — December sale",
+          "body": "180 days of full preparation with 20 mock tests. Lowest price of the year.",
+          "badge": "Up to 60% off",
+          "cta": {
+            "label": "Grab the offer",
+            "to": "/courses/ssc-cgl-complete-2027#plans"
+          },
+          "image": null,
+          "courseId": "crs_ssc_cgl",
+          "showCountdown": true,
+          "tone": "primary",
+          "audience": {
+            "who": "everyone",
+            "interests": []
+          },
+          "startsAt": null,
+          "endsAt": "2026-12-16T11:59:38.272Z"
+        },
+        {
+          "id": "slide_banking",
+          "title": "New Banking PO batch starts Monday",
+          "body": "Prelims + Mains with sectional tests and interview guidance.",
+          "badge": "New batch",
+          "cta": {
+            "label": "Join the batch",
+            "to": "/courses/banking-po-prelims-mains"
+          },
+          "image": null,
+          "courseId": "crs_banking_po",
+          "showCountdown": false,
+          "tone": "secondary",
+          "audience": {
+            "who": "everyone",
+            "interests": [
+              "cat_banking"
+            ]
+          },
+          "startsAt": null,
+          "endsAt": null
+        },
+        {
+          "id": "slide_free",
+          "title": "Free resources — download, keep and print",
+          "body": "Current affairs digests, interview kits and notes. Free forever with an account.",
+          "badge": "Free",
+          "cta": {
+            "label": "Browse free resources",
+            "to": "/free-resources"
+          },
+          "image": null,
+          "courseId": null,
+          "showCountdown": false,
+          "tone": "dark",
+          "audience": {
+            "who": "everyone",
+            "interests": []
+          },
+          "startsAt": null,
+          "endsAt": null
+        }
+      ]
+    },
+    {
+      "id": "home_goals",
+      "type": "goal_picker",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "What are you preparing for?",
+      "subheading": "Pick your goal — we will show the right courses, offers and exam dates first."
+    },
+    {
+      "id": "home_recommended",
+      "type": "recommended_courses",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Picked for your goal",
+      "subheading": "Courses that match what you are preparing for.",
+      "limit": 3
+    },
+    {
+      "id": "home_exams",
+      "type": "upcoming_exams",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Upcoming exams",
+      "subheading": "Application windows and exam dates. Turn on a reminder and we will alert you.",
+      "limit": 3
+    },
+    {
+      "id": "home_featured",
+      "type": "featured_courses",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Popular courses",
+      "subheading": "Chosen by thousands of learners this year.",
+      "limit": 3
+    },
+    {
+      "id": "home_highlights",
+      "type": "highlights",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Why learn with us",
+      "items": [
+        {
+          "id": "hl_time",
+          "icon": "timer",
+          "title": "Pay for the time you need",
+          "body": "Choose 30 days, 6 months or until exam day. Renew any time without losing days."
+        },
+        {
+          "id": "hl_devices",
+          "icon": "devices",
+          "title": "Learn on any device",
+          "body": "Phone, tablet or laptop — pick up exactly where you left off."
+        },
+        {
+          "id": "hl_secure",
+          "icon": "shield",
+          "title": "Secure streaming",
+          "body": "Lessons and notes are streamed securely and protected for every learner."
+        },
+        {
+          "id": "hl_support",
+          "icon": "support",
+          "title": "Doubt support",
+          "body": "Weekly live sessions and quick answers from mentors."
+        }
+      ]
+    },
+    {
+      "id": "home_testimonials",
+      "type": "testimonials",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Learners who made it",
+      "display": "carousel",
+      "items": [
+        {
+          "id": "t_ananya",
+          "name": "Ananya K.",
+          "role": "SSC CGL 2026, selected",
+          "quote": "The quant shortcuts alone saved me 10 minutes in Tier 1. The 180-day plan was perfect.",
+          "rating": 5,
+          "photo": null,
+          "visible": true
+        },
+        {
+          "id": "t_mohit",
+          "name": "Mohit P.",
+          "role": "IBPS PO 2025",
+          "quote": "DI caselets finally made sense. Renewing before the mains was simple.",
+          "rating": 5,
+          "photo": null,
+          "visible": true
+        },
+        {
+          "id": "t_fatima",
+          "name": "Fatima S.",
+          "role": "Spoken English learner",
+          "quote": "I speak in interviews without freezing now. Short lessons fit my work schedule.",
+          "rating": 4,
+          "photo": null,
+          "visible": true
+        },
+        {
+          "id": "t_rakesh",
+          "name": "Rakesh M.",
+          "role": "Railway NTPC 2026, selected",
+          "quote": "Reasoning masterclass plus daily current affairs — that combination got me through.",
+          "rating": 5,
+          "photo": null,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "home_faq",
+      "type": "faq",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Questions learners ask",
+      "items": [
+        {
+          "id": "faq_days",
+          "question": "What happens when my access period ends?",
+          "answer": "The course locks, and your progress is kept. Renew any time — the new period starts when the current one ends, so renewing early never loses days."
+        },
+        {
+          "id": "faq_download",
+          "question": "Can I download the videos or PDFs?",
+          "answer": "No. Everything is streamed securely for viewing on this site, on any device you are logged in on."
+        },
+        {
+          "id": "faq_many",
+          "question": "Can I buy several courses together?",
+          "answer": "Yes. Add them to your cart and pay once; each course gets its own access period."
+        }
+      ]
+    },
+    {
+      "id": "home_cta",
+      "type": "cta",
+      "visible": true,
+      "audience": {
+        "who": "guests",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Start learning today",
+      "body": "Create a free account to try preview lessons, then choose a plan when you are ready.",
+      "cta": {
+        "label": "Get started",
+        "to": "/register"
+      }
+    }
+  ],
+  "chat": {
+    "enabled": true,
+    "number": "",
+    "title": "Chat with us",
+    "greeting": "Hi! How can we help you? Pick a question or write to us on WhatsApp.",
+    "message": "Hi, I have a question about your courses.",
+    "replies": [
+      {
+        "id": "chat_buy",
+        "question": "How do I buy a course?",
+        "answer": "Log in, open the course, choose a plan and pay online. The course then opens in My Library."
+      },
+      {
+        "id": "chat_free",
+        "question": "Are there free resources?",
+        "answer": "Yes. Open “Free resources” in the menu. Log in to open, download and print them."
+      },
+      {
+        "id": "chat_access",
+        "question": "I paid but cannot open my course",
+        "answer": "Please log out and log in again. If it is still locked, send us your registered email and the payment date on WhatsApp."
+      }
+    ]
+  }
+}

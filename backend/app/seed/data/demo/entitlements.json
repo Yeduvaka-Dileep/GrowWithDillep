@@ -1,0 +1,157 @@
+[
+  {
+    "id": "ent_1001",
+    "userId": "usr_student",
+    "resource": {
+      "id": "crs_ssc_cgl",
+      "type": "course",
+      "title": "SSC CGL 2027 — Complete Course",
+      "slug": "ssc-cgl-complete-2027",
+      "path": "/sec_courses/crs_ssc_cgl/"
+    },
+    "status": "active",
+    "source": "purchase",
+    "productName": "SSC CGL 2027 — 180 days",
+    "startsAt": "2026-08-13T11:59:38.272Z",
+    "expiresAt": "2027-02-09T11:59:38.272Z",
+    "orderId": "ord_8f3k2a"
+  },
+  {
+    "id": "ent_1002",
+    "userId": "usr_student",
+    "resource": {
+      "id": "crs_banking_po",
+      "type": "course",
+      "title": "Banking PO — Prelims + Mains",
+      "slug": "banking-po-prelims-mains",
+      "path": "/sec_courses/crs_banking_po/"
+    },
+    "status": "active",
+    "source": "purchase",
+    "productName": "Banking PO — 90 days",
+    "startsAt": "2026-09-16T11:59:38.272Z",
+    "expiresAt": "2026-12-15T11:59:38.272Z",
+    "orderId": "ord_7d1m9q"
+  },
+  {
+    "id": "ent_1003",
+    "userId": "usr_student",
+    "resource": {
+      "id": "crs_spoken_english",
+      "type": "course",
+      "title": "Spoken English with Confidence",
+      "slug": "spoken-english-confidence",
+      "path": "/sec_courses/crs_spoken_english/"
+    },
+    "status": "active",
+    "source": "purchase",
+    "productName": "Spoken English — 30 days",
+    "startsAt": "2026-10-30T11:59:38.272Z",
+    "expiresAt": "2026-11-29T11:59:38.272Z",
+    "orderId": "ord_2b6x4p"
+  },
+  {
+    "id": "ent_1004",
+    "userId": "usr_student",
+    "resource": {
+      "id": "crs_reasoning",
+      "type": "course",
+      "title": "Logical Reasoning Masterclass",
+      "slug": "logical-reasoning-masterclass",
+      "path": "/sec_courses/crs_reasoning/"
+    },
+    "status": "active",
+    "source": "admin_grant",
+    "productName": "Scholarship access (granted by admin)",
+    "startsAt": "2026-12-06T11:59:38.272Z",
+    "expiresAt": "2027-01-05T11:59:38.272Z",
+    "orderId": null,
+    "grantedBy": "usr_admin"
+  },
+  {
+    "id": "ent_2001",
+    "userId": "usr_1001",
+    "resource": {
+      "id": "crs_banking_po",
+      "type": "course",
+      "title": "Banking PO — Prelims + Mains",
+      "slug": "banking-po-prelims-mains",
+      "path": "/sec_courses/crs_banking_po/"
+    },
+    "status": "active",
+    "source": "purchase",
+    "productName": "Banking PO — Prelims + Mains — 1 year",
+    "startsAt": "2026-05-25T11:59:38.272Z",
+    "expiresAt": "2027-05-25T11:59:38.272Z",
+    "orderId": "ord_9a1b2c"
+  },
+  {
+    "id": "ent_2002",
+    "userId": "usr_1002",
+    "resource": {
+      "id": "crs_python",
+      "type": "course",
+      "title": "Python for Absolute Beginners",
+      "slug": "python-for-absolute-beginners",
+      "path": "/sec_courses/crs_python/"
+    },
+    "status": "active",
+    "source": "purchase",
+    "productName": "Python for Absolute Beginners — 90 days",
+    "startsAt": "2026-09-18T11:59:38.272Z",
+    "expiresAt": "2026-12-17T11:59:38.272Z",
+    "orderId": "ord_3c4d5e"
+  },
+  {
+    "id": "ent_2003",
+    "userId": "usr_1004",
+    "resource": {
+      "id": "crs_ssc_cgl",
+      "type": "course",
+      "title": "SSC CGL 2027 — Complete Course",
+      "slug": "ssc-cgl-complete-2027",
+      "path": "/sec_courses/crs_ssc_cgl/"
+    },
+    "status": "active",
+    "source": "purchase",
+    "productName": "SSC CGL 2027 — 30 days",
+    "startsAt": "2026-10-27T11:59:38.272Z",
+    "expiresAt": "2026-11-26T11:59:38.272Z",
+    "orderId": "ord_6f7g8h"
+  },
+  {
+    "id": "ent_2004",
+    "userId": "usr_1006",
+    "resource": {
+      "id": "crs_banking_po",
+      "type": "course",
+      "title": "Banking PO — Prelims + Mains",
+      "slug": "banking-po-prelims-mains",
+      "path": "/sec_courses/crs_banking_po/"
+    },
+    "status": "revoked",
+    "source": "purchase",
+    "productName": "Banking PO — 90 days",
+    "startsAt": "2026-11-11T11:59:38.272Z",
+    "expiresAt": "2027-02-09T11:59:38.272Z",
+    "orderId": "ord_1j2k3l"
+  },
+  {
+    "id": "ent_2005",
+    "userId": "usr_1007",
+    "resource": {
+      "id": "crs_banking_po",
+      "type": "course",
+      "title": "Banking PO — Prelims + Mains",
+      "slug": "banking-po-prelims-mains",
+      "path": "/sec_courses/crs_banking_po/"
+    },
+    "status": "active",
+    "source": "admin_grant",
+    "productName": "Scholarship access (granted by co-admin)",
+    "startsAt": "2026-12-01T11:59:38.272Z",
+    "expiresAt": "2027-03-01T11:59:38.272Z",
+    "orderId": null,
+    "grantedBy": "usr_coadmin"
+  }
+]

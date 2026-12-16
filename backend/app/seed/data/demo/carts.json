@@ -1,0 +1,35 @@
+{
+  "carts": {
+    "usr_member": [
+      {
+        "priceId": "prc_ssc_180",
+        "productId": "prd_ssc_cgl",
+        "addedAt": "2026-12-08T11:59:38.267Z"
+      }
+    ],
+    "usr_1001": [
+      {
+        "priceId": "prc_reason_60",
+        "productId": "prd_reasoning",
+        "addedAt": "2026-12-05T11:59:38.267Z"
+      },
+      {
+        "priceId": "prc_bank_90",
+        "productId": "prd_banking_po",
+        "addedAt": "2026-12-05T11:59:38.267Z"
+      }
+    ],
+    "usr_1004": [
+      {
+        "priceId": "prc_py_90",
+        "productId": "prd_python",
+        "addedAt": "2026-12-10T11:59:38.267Z"
+      }
+    ]
+  },
+  "wishlists": {
+    "usr_student": [
+      "crs_python"
+    ]
+  }
+}

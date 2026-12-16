@@ -1,0 +1,57 @@
+[
+  {
+    "productIds": [],
+    "userIds": [],
+    "startsAt": null,
+    "endsAt": null,
+    "maxRedemptions": null,
+    "redeemedBy": [
+      "usr_1001",
+      "usr_1002"
+    ],
+    "showAtCheckout": true,
+    "isActive": true,
+    "createdAt": "2026-11-11T11:59:38.271Z",
+    "id": "cpn_welcome",
+    "code": "WELCOME20",
+    "description": "Welcome offer: 20% off any plan",
+    "discountType": "percent",
+    "value": 20
+  },
+  {
+    "productIds": [],
+    "userIds": [
+      "usr_student"
+    ],
+    "startsAt": null,
+    "endsAt": "2026-12-25T11:59:38.271Z",
+    "maxRedemptions": null,
+    "redeemedBy": [],
+    "showAtCheckout": true,
+    "isActive": true,
+    "createdAt": "2026-11-11T11:59:38.271Z",
+    "id": "cpn_priya",
+    "code": "PRIYA30",
+    "description": "Loyalty offer for Priya: 30% off a renewal",
+    "discountType": "percent",
+    "value": 30
+  },
+  {
+    "productIds": [],
+    "userIds": [],
+    "startsAt": "2026-10-12T11:59:38.271Z",
+    "endsAt": "2026-11-01T11:59:38.271Z",
+    "maxRedemptions": null,
+    "redeemedBy": [
+      "usr_1004"
+    ],
+    "showAtCheckout": false,
+    "isActive": true,
+    "createdAt": "2026-11-11T11:59:38.271Z",
+    "id": "cpn_diwali",
+    "code": "DIWALI50",
+    "description": "Diwali sale: 50% off",
+    "discountType": "percent",
+    "value": 50
+  }
+]

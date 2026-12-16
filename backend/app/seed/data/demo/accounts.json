@@ -1,0 +1,299 @@
+[
+  {
+    "id": "usr_student",
+    "name": "Priya Sharma",
+    "email": "student@demo.in",
+    "password": "Demo@1234",
+    "phone": "+91 98450 12345",
+    "adminRole": null,
+    "profile": {
+      "learnerType": "job_seeker",
+      "qualification": "graduate",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "targetExam": "SSC CGL 2027",
+      "interests": [
+        "cat_govt",
+        "cat_banking"
+      ],
+      "avatarUrl": null,
+      "onboardedAt": "2026-06-14T09:35:00.000Z"
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-06-14T09:30:00.000Z",
+    "lastActiveAt": "2026-12-07T15:10:00.000Z"
+  },
+  {
+    "id": "usr_member",
+    "name": "Rahul Verma",
+    "email": "member@demo.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-11-20T12:00:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_admin",
+    "name": "Anita Rao",
+    "email": "admin@demo.in",
+    "password": "Admin@1234",
+    "phone": null,
+    "adminRole": "owner",
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-01-05T08:00:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_coadmin",
+    "name": "Karan Mehta",
+    "email": "coadmin@demo.in",
+    "password": "Admin@1234",
+    "phone": null,
+    "adminRole": "co_admin",
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-03-02T10:00:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_1001",
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": "student",
+      "qualification": null,
+      "state": "Tamil Nadu",
+      "city": null,
+      "targetExam": null,
+      "interests": [
+        "cat_govt"
+      ],
+      "avatarUrl": null,
+      "onboardedAt": "2026-06-14T09:35:00.000Z"
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-02-11T06:20:00.000Z",
+    "lastActiveAt": "2026-12-06T08:00:00.000Z"
+  },
+  {
+    "id": "usr_1002",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": "job_seeker",
+      "qualification": null,
+      "state": "Kerala",
+      "city": null,
+      "targetExam": null,
+      "interests": [
+        "cat_banking"
+      ],
+      "avatarUrl": null,
+      "onboardedAt": "2026-06-14T09:35:00.000Z"
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-04-03T11:45:00.000Z",
+    "lastActiveAt": "2026-12-05T18:30:00.000Z",
+    "referredBy": "usr_student"
+  },
+  {
+    "id": "usr_1003",
+    "name": "Fatima Khan",
+    "email": "fatima.khan@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-05-21T07:10:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_1004",
+    "name": "Rohit Gupta",
+    "email": "rohit.gupta@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": "working",
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [
+        "cat_tech",
+        "cat_skills"
+      ],
+      "avatarUrl": null,
+      "onboardedAt": "2026-06-14T09:35:00.000Z"
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-07-08T13:00:00.000Z",
+    "lastActiveAt": "2026-11-28T09:15:00.000Z"
+  },
+  {
+    "id": "usr_1005",
+    "name": "Meera Pillai",
+    "email": "meera.pillai@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-08-15T04:30:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_1006",
+    "name": "Suresh Kumar",
+    "email": "suresh.kumar@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "blocked",
+    "blockedReason": "Shared the login with several people (5 devices in one day).",
+    "createdAt": "2026-09-01T10:00:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_1007",
+    "name": "Divya Reddy",
+    "email": "divya.reddy@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-10-12T12:40:00.000Z",
+    "lastActiveAt": "2026-12-07T20:05:00.000Z"
+  },
+  {
+    "id": "usr_1008",
+    "name": "Aman Joshi",
+    "email": "aman.joshi@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-11-25T16:00:00.000Z",
+    "lastActiveAt": null
+  },
+  {
+    "id": "usr_1009",
+    "name": "Kavya Menon",
+    "email": "kavya.menon@example.in",
+    "password": "Demo@1234",
+    "phone": null,
+    "adminRole": null,
+    "profile": {
+      "learnerType": null,
+      "qualification": null,
+      "state": null,
+      "city": null,
+      "targetExam": null,
+      "interests": [],
+      "avatarUrl": null,
+      "onboardedAt": null
+    },
+    "status": "active",
+    "blockedReason": null,
+    "createdAt": "2026-12-01T05:50:00.000Z",
+    "lastActiveAt": null
+  }
+]

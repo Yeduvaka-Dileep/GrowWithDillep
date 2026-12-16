@@ -1,0 +1,86 @@
+[
+  {
+    "id": "exm_ssc_cgl",
+    "name": "SSC CGL 2027",
+    "conductingBody": "Staff Selection Commission",
+    "categoryId": "cat_govt",
+    "applyStartsAt": "2026-12-01T11:59:38.265Z",
+    "applyEndsAt": "2026-12-15T11:59:38.267Z",
+    "examDate": "2027-02-24T11:59:38.267Z",
+    "officialUrl": "https://ssc.gov.in",
+    "courseId": "crs_ssc_cgl",
+    "notes": "Tier 1 is computer based. Graduates aged 18–32."
+  },
+  {
+    "id": "exm_ibps_po",
+    "name": "IBPS PO 2027",
+    "conductingBody": "Institute of Banking Personnel Selection",
+    "categoryId": "cat_banking",
+    "applyStartsAt": "2026-12-23T11:59:38.267Z",
+    "applyEndsAt": "2027-01-13T11:59:38.267Z",
+    "examDate": "2027-03-11T11:59:38.267Z",
+    "officialUrl": "https://www.ibps.in",
+    "courseId": "crs_banking_po",
+    "notes": "Prelims, Mains and Interview. Graduates aged 20–30."
+  },
+  {
+    "id": "exm_rrb_ntpc",
+    "name": "RRB NTPC 2026",
+    "conductingBody": "Railway Recruitment Boards",
+    "categoryId": "cat_govt",
+    "applyStartsAt": "2026-10-12T11:59:38.267Z",
+    "applyEndsAt": "2026-11-11T11:59:38.267Z",
+    "examDate": "2026-12-20T11:59:38.267Z",
+    "officialUrl": "https://indianrailways.gov.in",
+    "courseId": "crs_reasoning",
+    "notes": "CBT 1 for graduate and undergraduate posts."
+  },
+  {
+    "id": "exm_upsc_pre",
+    "name": "UPSC Civil Services Prelims 2027",
+    "conductingBody": "Union Public Service Commission",
+    "categoryId": "cat_govt",
+    "applyStartsAt": "2027-01-25T11:59:38.267Z",
+    "applyEndsAt": "2027-02-14T11:59:38.267Z",
+    "examDate": null,
+    "officialUrl": "https://upsc.gov.in",
+    "courseId": "crs_upsc_prelims",
+    "notes": "Exam date to be announced in the notification."
+  },
+  {
+    "id": "exm_sbi_clerk",
+    "name": "SBI Clerk 2026",
+    "conductingBody": "State Bank of India",
+    "categoryId": "cat_banking",
+    "applyStartsAt": "2026-09-12T11:59:38.267Z",
+    "applyEndsAt": "2026-10-02T11:59:38.267Z",
+    "examDate": "2026-11-21T11:59:38.267Z",
+    "officialUrl": "https://sbi.co.in/web/careers",
+    "courseId": null,
+    "notes": "Results expected next month."
+  },
+  {
+    "id": "exm_gate",
+    "name": "GATE 2027",
+    "conductingBody": "IIT Roorkee (organising institute)",
+    "categoryId": "cat_tech",
+    "applyStartsAt": "2026-11-16T11:59:38.267Z",
+    "applyEndsAt": "2026-12-23T11:59:38.267Z",
+    "examDate": "2027-02-04T11:59:38.267Z",
+    "officialUrl": "https://gate2027.iitr.ac.in",
+    "courseId": "crs_python",
+    "notes": "Computer based. Scores are used for M.Tech admissions and PSU jobs."
+  },
+  {
+    "id": "exm_tnpsc_g4",
+    "name": "TNPSC Group 4 2027",
+    "conductingBody": "Tamil Nadu Public Service Commission",
+    "categoryId": "cat_govt",
+    "applyStartsAt": "2026-12-31T11:59:38.267Z",
+    "applyEndsAt": "2027-01-30T11:59:38.267Z",
+    "examDate": "2027-03-31T11:59:38.267Z",
+    "officialUrl": "https://www.tnpsc.gov.in",
+    "courseId": null,
+    "notes": "State exam: VAO, junior assistant and typist posts. 10th pass and above."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "sec_courses",
+    "title": "All courses",
+    "slug": "all-courses",
+    "path": "/sec_courses/",
+    "visibility": "paid"
+  }
+]

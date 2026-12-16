@@ -1,0 +1,10 @@
+{
+  "name": "learning-platform",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

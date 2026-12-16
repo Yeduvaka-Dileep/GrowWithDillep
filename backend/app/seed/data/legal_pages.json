@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "terms",
+    "title": "Terms of use",
+    "updatedAt": "2026-11-01T04:30:00.000Z",
+    "sections": [
+      {
+        "heading": "Your account",
+        "body": "You are responsible for keeping your login details private. Accounts are personal and may not be shared."
+      },
+      {
+        "heading": "Access to content",
+        "body": "A purchase gives you personal, online-only access to the content for the period shown at checkout. Content may not be downloaded, recorded or redistributed."
+      },
+      {
+        "heading": "Changes",
+        "body": "We may update these terms. The date at the top shows when they last changed."
+      }
+    ]
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy policy",
+    "updatedAt": "2026-11-01T04:30:00.000Z",
+    "sections": [
+      {
+        "heading": "What we collect",
+        "body": "Your name, email, purchase history and learning progress, so we can provide the service."
+      },
+      {
+        "heading": "Payments",
+        "body": "Payments are processed by our payment partner. We never see or store your card details."
+      },
+      {
+        "heading": "Your rights",
+        "body": "You can ask us to export or delete your data by contacting support."
+      }
+    ]
+  },
+  {
+    "slug": "refunds",
+    "title": "Refund policy",
+    "updatedAt": "2026-11-01T04:30:00.000Z",
+    "sections": [
+      {
+        "heading": "Eligibility",
+        "body": "You can request a refund within 7 days of purchase if you have watched less than 20% of the course."
+      },
+      {
+        "heading": "What happens after a refund",
+        "body": "Access to the refunded content ends as soon as the refund is processed."
+      }
+    ]
+  }
+]

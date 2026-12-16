@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cat_govt",
+    "name": "Government exams",
+    "slug": "government-exams"
+  },
+  {
+    "id": "cat_banking",
+    "name": "Banking",
+    "slug": "banking"
+  },
+  {
+    "id": "cat_skills",
+    "name": "Skills & careers",
+    "slug": "skills-careers"
+  },
+  {
+    "id": "cat_tech",
+    "name": "Technology",
+    "slug": "technology"
+  }
+]

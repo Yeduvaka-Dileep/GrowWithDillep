@@ -1,0 +1,162 @@
+[
+  {
+    "id": "prd_ssc_cgl",
+    "kind": "course",
+    "name": "SSC CGL 2027 — Complete Course",
+    "description": "Full course access for the period you choose.",
+    "resourceIds": [
+      "crs_ssc_cgl"
+    ],
+    "isActive": true,
+    "prices": [
+      {
+        "id": "prc_ssc_30",
+        "productId": "prd_ssc_cgl",
+        "label": "30 days",
+        "amountPaise": 39900,
+        "compareAtPaise": 79900,
+        "validityDays": 30,
+        "fixedEndsAt": null,
+        "isRecommended": false
+      },
+      {
+        "id": "prc_ssc_180",
+        "productId": "prd_ssc_cgl",
+        "label": "180 days",
+        "amountPaise": 149900,
+        "compareAtPaise": 299900,
+        "validityDays": 180,
+        "fixedEndsAt": null,
+        "isRecommended": true
+      },
+      {
+        "id": "prc_ssc_exam",
+        "productId": "prd_ssc_cgl",
+        "label": "Until exam day",
+        "amountPaise": 119900,
+        "compareAtPaise": 249900,
+        "validityDays": null,
+        "fixedEndsAt": "2027-06-30T18:29:59.000Z",
+        "isRecommended": false
+      }
+    ]
+  },
+  {
+    "id": "prd_banking_po",
+    "kind": "course",
+    "name": "Banking PO — Prelims + Mains",
+    "description": "Prelims and mains preparation with mock tests.",
+    "resourceIds": [
+      "crs_banking_po"
+    ],
+    "isActive": true,
+    "prices": [
+      {
+        "id": "prc_bank_90",
+        "productId": "prd_banking_po",
+        "label": "90 days",
+        "amountPaise": 99900,
+        "compareAtPaise": 199900,
+        "validityDays": 90,
+        "fixedEndsAt": null,
+        "isRecommended": true
+      },
+      {
+        "id": "prc_bank_365",
+        "productId": "prd_banking_po",
+        "label": "1 year",
+        "amountPaise": 249900,
+        "compareAtPaise": 499900,
+        "validityDays": 365,
+        "fixedEndsAt": null,
+        "isRecommended": false
+      }
+    ]
+  },
+  {
+    "id": "prd_reasoning",
+    "kind": "course",
+    "name": "Logical Reasoning Masterclass",
+    "description": "Every reasoning topic asked in competitive exams.",
+    "resourceIds": [
+      "crs_reasoning"
+    ],
+    "isActive": true,
+    "prices": [
+      {
+        "id": "prc_reason_60",
+        "productId": "prd_reasoning",
+        "label": "60 days",
+        "amountPaise": 49900,
+        "compareAtPaise": 99900,
+        "validityDays": 60,
+        "fixedEndsAt": null,
+        "isRecommended": true
+      }
+    ]
+  },
+  {
+    "id": "prd_spoken_english",
+    "kind": "course",
+    "name": "Spoken English with Confidence",
+    "description": "Daily speaking practice and interview English.",
+    "resourceIds": [
+      "crs_spoken_english"
+    ],
+    "isActive": true,
+    "prices": [
+      {
+        "id": "prc_eng_30",
+        "productId": "prd_spoken_english",
+        "label": "30 days",
+        "amountPaise": 29900,
+        "compareAtPaise": 59900,
+        "validityDays": 30,
+        "fixedEndsAt": null,
+        "isRecommended": false
+      },
+      {
+        "id": "prc_eng_90",
+        "productId": "prd_spoken_english",
+        "label": "90 days",
+        "amountPaise": 69900,
+        "compareAtPaise": 149900,
+        "validityDays": 90,
+        "fixedEndsAt": null,
+        "isRecommended": true
+      }
+    ]
+  },
+  {
+    "id": "prd_python",
+    "kind": "course",
+    "name": "Python for Absolute Beginners",
+    "description": "Learn programming from zero with hands-on projects.",
+    "resourceIds": [
+      "crs_python"
+    ],
+    "isActive": true,
+    "prices": [
+      {
+        "id": "prc_py_90",
+        "productId": "prd_python",
+        "label": "90 days",
+        "amountPaise": 129900,
+        "compareAtPaise": 249900,
+        "validityDays": 90,
+        "fixedEndsAt": null,
+        "isRecommended": true
+      },
+      {
+        "id": "prc_py_365",
+        "productId": "prd_python",
+        "label": "1 year",
+        "amountPaise": 299900,
+        "compareAtPaise": 599900,
+        "validityDays": 365,
+        "fixedEndsAt": null,
+        "isRecommended": false
+      }
+    ]
+  }
+]
