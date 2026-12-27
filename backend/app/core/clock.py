@@ -1,6 +1,8 @@
 """Time helpers. Everything is stored and compared in UTC; India time (IST) only for display rules."""
 
-from datetime import UTC, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
+
+UTC = timezone.utc
 
 IST = timezone(timedelta(hours=5, minutes=30))
 

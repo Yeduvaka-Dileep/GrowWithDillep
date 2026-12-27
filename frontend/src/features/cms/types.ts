@@ -148,6 +148,13 @@ export type UpcomingExamsSection = SectionBase & {
   limit: number
 }
 
+export type JobNotificationsSection = SectionBase & {
+  type: 'job_notifications'
+  heading: string
+  subheading: string
+  limit: number
+}
+
 /** "What are you preparing for?" — shown to viewers who have not chosen a goal yet. */
 export type GoalPickerSection = SectionBase & {
   type: 'goal_picker'
@@ -223,6 +230,7 @@ export type HomeSection =
   | RecommendedCoursesSection
   | GoalPickerSection
   | UpcomingExamsSection
+  | JobNotificationsSection
   | HighlightsSection
   | TestimonialsSection
   | StatsSection

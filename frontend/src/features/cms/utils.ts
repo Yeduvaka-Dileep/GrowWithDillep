@@ -91,6 +91,7 @@ export const SECTION_LABEL: Record<HomeSectionType, string> = {
   recommended_courses: 'Picked for your goal',
   goal_picker: 'Goal picker',
   upcoming_exams: 'Upcoming exams',
+  job_notifications: 'Job notifications',
   highlights: 'Highlights',
   testimonials: 'Testimonials',
   stats: 'Numbers (count up)',
@@ -107,6 +108,7 @@ export const SECTION_HINT: Record<HomeSectionType, string> = {
   recommended_courses: 'Courses for each viewer’s goals. Hidden for viewers without goals.',
   goal_picker: '"What are you preparing for?" chips. Hidden once the viewer has chosen.',
   upcoming_exams: 'Next application and exam dates for the viewer’s goals, with “Remind me”.',
+  job_notifications: 'Latest Government and Private job alerts with deadline and batch filters.',
   highlights: 'Reasons to learn with you, with icons.',
   testimonials: 'Learner stories with photo and stars.',
   stats: 'Big numbers that count up (learners, selections…).',
@@ -181,6 +183,14 @@ export function newSection(type: HomeSectionType): HomeSection {
         heading: 'Upcoming exams',
         subheading: 'Do not miss an application date.',
         limit: 3,
+      }
+    case 'job_notifications':
+      return {
+        ...base('jobs'),
+        type,
+        heading: 'Latest Job Notifications',
+        subheading: 'Verified Government & Private openings — filter by deadline, latest, and batch.',
+        limit: 6,
       }
     case 'highlights':
       return {

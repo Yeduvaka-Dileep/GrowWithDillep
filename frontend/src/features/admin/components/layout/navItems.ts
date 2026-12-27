@@ -1,4 +1,5 @@
 import AdminPanelSettingsOutlinedIcon from '@mui/icons-material/AdminPanelSettingsOutlined'
+import ArticleOutlinedIcon from '@mui/icons-material/ArticleOutlined'
 import AutoAwesomeOutlinedIcon from '@mui/icons-material/AutoAwesomeOutlined'
 import AutorenewOutlinedIcon from '@mui/icons-material/AutorenewOutlined'
 import CampaignOutlinedIcon from '@mui/icons-material/CampaignOutlined'
@@ -15,6 +16,7 @@ import PeopleAltOutlinedIcon from '@mui/icons-material/PeopleAltOutlined'
 import ReceiptLongOutlinedIcon from '@mui/icons-material/ReceiptLongOutlined'
 import TuneOutlinedIcon from '@mui/icons-material/TuneOutlined'
 import VideoLibraryOutlinedIcon from '@mui/icons-material/VideoLibraryOutlined'
+import WorkOutlineOutlinedIcon from '@mui/icons-material/WorkOutlineOutlined'
 
 import type { Permission } from '@/features/auth'
 
@@ -78,6 +80,18 @@ export const ADMIN_NAV: readonly AdminNavGroup[] = [
         to: '/admin/prompts',
         icon: AutoAwesomeOutlinedIcon,
         permission: 'content.write',
+      },
+      {
+        label: 'Job notifications',
+        to: '/admin/jobs',
+        icon: WorkOutlineOutlinedIcon,
+        permission: 'site.write',
+      },
+      {
+        label: 'Blog articles',
+        to: '/admin/blog',
+        icon: ArticleOutlinedIcon,
+        permission: 'site.write',
       },
     ],
   },

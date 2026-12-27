@@ -106,6 +106,7 @@ function sectionProblem(s: HomeSection, where: string): string | null {
         ? null
         : `${where}: show 1 to ${MAX_ITEMS} courses.`
     case 'goal_picker':
+    case 'job_notifications':
       return null
     case 'highlights':
       if (s.items.length > MAX_ITEMS) return `${where}: use at most ${MAX_ITEMS} items.`

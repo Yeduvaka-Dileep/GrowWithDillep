@@ -27,6 +27,14 @@
       "to": "/courses"
     },
     {
+      "label": "Jobs",
+      "to": "/jobs"
+    },
+    {
+      "label": "Blog",
+      "to": "/blog"
+    },
+    {
       "label": "Free resources",
       "to": "/free-resources"
     },
@@ -390,6 +398,20 @@
       "heading": "Popular courses",
       "subheading": "Chosen by thousands of learners this year.",
       "limit": 3
+    },
+    {
+      "id": "home_jobs",
+      "type": "job_notifications",
+      "visible": true,
+      "audience": {
+        "who": "everyone",
+        "interests": []
+      },
+      "startsAt": null,
+      "endsAt": null,
+      "heading": "Latest Job Notifications",
+      "subheading": "Verified Government & Private openings — filter by deadline, latest, batch, and stream.",
+      "limit": 6
     },
     {
       "id": "home_highlights",

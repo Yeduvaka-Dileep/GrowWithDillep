@@ -4,10 +4,12 @@ import { RouteFallback } from '@/components/feedback'
 import { accountRoutes } from '@/features/account'
 import { adminRoutes } from '@/features/admin'
 import { authRoutes, RequireAdmin, RequireAuth } from '@/features/auth'
+import { blogRoutes } from '@/features/blog'
 import { catalogRoutes } from '@/features/catalog'
 import { careersRoutes } from '@/features/careers'
 import { cartRoutes, checkoutRoutes } from '@/features/checkout'
 import { cmsRoutes, SiteLayout } from '@/features/cms'
+import { jobsRoutes } from '@/features/jobs'
 import { learningRoutes } from '@/features/learning'
 import { libraryRoutes } from '@/features/library'
 import { promptsRoutes } from '@/features/prompts'
@@ -46,6 +48,8 @@ export const routes: RouteObject[] = [
           ...authRoutes,
           ...cartRoutes,
           ...careersRoutes,
+          ...jobsRoutes,
+          ...blogRoutes,
           ...promptsRoutes,
           {
             Component: RequireAuth,

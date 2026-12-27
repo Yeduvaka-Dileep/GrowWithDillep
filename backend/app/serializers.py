@@ -6,8 +6,9 @@ Each function matches a TypeScript type in `frontend/src/features/*/types.ts`.
 from app.core.clock import iso
 from app.core.youtube import youtube_url
 from app.models import (
-    AuditEntry, Broadcast, Category, Coupon, Course, Entitlement, Exam, LegalPage, Lesson,
-    MediaAsset, Order, Price, Product, Prompt, PromptCategory, Review, Section, User, UserBatch,
+    AuditEntry, BlogPost, Broadcast, Category, Coupon, Course, Entitlement, Exam, JobPosting,
+    LegalPage, Lesson, MediaAsset, Order, Price, Product, Prompt, PromptCategory, Review, Section,
+    User, UserBatch,
 )
 
 
@@ -199,3 +200,32 @@ def audit(row: AuditEntry) -> dict:
 def batch(row: UserBatch) -> dict:
     return {"id": row.id, "name": row.name, "userIds": row.user_ids, "createdBy": row.created_by,
             "createdAt": iso(row.created_at)}
+
+
+def blog_post(row: BlogPost, *, include_content: bool = True) -> dict:
+    data = {
+        "id": row.id, "slug": row.slug, "title": row.title, "excerpt": row.excerpt,
+        "category": row.category, "tags": row.tags or [], "authorName": row.author_name,
+        "readingMinutes": row.reading_minutes, "coverImageUrl": row.cover_image_url,
+        "relatedCourseSlug": row.related_course_slug,
+        "relatedJobSector": row.related_job_sector, "isFeatured": row.is_featured,
+        "status": row.status, "views": row.views, "publishedAt": iso(row.published_at),
+        "createdAt": iso(row.created_at), "updatedAt": iso(row.updated_at),
+    }
+    if include_content:
+        data["content"] = row.content
+    return data
+
+
+def job_posting(row: JobPosting) -> dict:
+    return {
+        "id": row.id, "slug": row.slug, "title": row.title, "organization": row.organization,
+        "sector": row.sector, "category": row.category, "jobType": row.job_type,
+        "workMode": row.work_mode, "location": row.location, "batches": row.batches or [],
+        "qualification": row.qualification, "experience": row.experience,
+        "salaryText": row.salary_text, "vacancies": row.vacancies, "applyUrl": row.apply_url,
+        "summary": row.summary, "description": row.description, "tags": row.tags or [],
+        "relatedCourseSlug": row.related_course_slug, "postedAt": iso(row.posted_at),
+        "deadlineAt": iso(row.deadline_at), "isFeatured": row.is_featured, "status": row.status,
+        "createdAt": iso(row.created_at), "updatedAt": iso(row.updated_at),
+    }

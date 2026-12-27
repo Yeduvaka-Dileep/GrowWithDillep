@@ -28,13 +28,22 @@ def env_int(name: str, default: int) -> int:
     return default if value in (None, "") else int(value)
 
 
+def _database_uri() -> str:
+    uri = env("DATABASE_URL") or f"sqlite:///{INSTANCE_DIR / 'app.db'}"
+    if uri.startswith("postgres://"):
+        return uri.replace("postgres://", "postgresql+psycopg://", 1)
+    if uri.startswith("postgresql://"):
+        return uri.replace("postgresql://", "postgresql+psycopg://", 1)
+    return uri
+
+
 class Config:
     APP_ENV = env("APP_ENV", "development")
     SITE_URL = env("SITE_URL", "http://localhost:5173")
     SECRET_KEY = env("SECRET_KEY", "dev-only-change-me")
 
     # Database: SQLite locally, PostgreSQL in production. Only this URL changes.
-    SQLALCHEMY_DATABASE_URI = env("DATABASE_URL", f"sqlite:///{INSTANCE_DIR / 'app.db'}")
+    SQLALCHEMY_DATABASE_URI = _database_uri()
     SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
 
     # Rate limits: in memory locally, Redis in production (`redis://…`).

@@ -121,7 +121,7 @@ def section_problem(s: dict, where: str):
                 if slide.get("showCountdown") and not slide.get("endsAt") else None,
             )
         return each(slides, slide_problem)
-    if kind in ("featured_courses", "recommended_courses", "upcoming_exams"):
+    if kind in ("featured_courses", "recommended_courses", "upcoming_exams", "job_notifications"):
         limit = s.get("limit") or 0
         return None if 1 <= limit <= MAX_ITEMS else f"{where}: show 1 to {MAX_ITEMS} courses."
     if kind == "goal_picker":

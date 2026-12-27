@@ -129,6 +129,18 @@ export const adminRoutes: RouteObject[] = [
             Component: (await import('./pages/CareersAdminPage')).CareersAdminPage,
           }),
         },
+        {
+          path: 'jobs',
+          lazy: async () => ({
+            Component: (await import('./pages/JobsAdminPage')).JobsAdminPage,
+          }),
+        },
+        {
+          path: 'blog',
+          lazy: async () => ({
+            Component: (await import('./pages/BlogAdminPage')).BlogAdminPage,
+          }),
+        },
       ]),
       guarded('content.write', [
         {

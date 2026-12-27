@@ -17,9 +17,18 @@ export default defineConfig(({ mode }) => {
     server: {
       port: 5173,
       strictPort: true,
+      allowedHosts: true,
       // Forward API calls to the FastAPI backend during local development.
       proxy: {
         '/api': {
+          target: env.VITE_DEV_API_PROXY_TARGET || 'http://127.0.0.1:8000',
+          changeOrigin: true,
+        },
+        '/sitemap.xml': {
+          target: env.VITE_DEV_API_PROXY_TARGET || 'http://127.0.0.1:8000',
+          changeOrigin: true,
+        },
+        '/robots.txt': {
           target: env.VITE_DEV_API_PROXY_TARGET || 'http://127.0.0.1:8000',
           changeOrigin: true,
         },
@@ -27,6 +36,22 @@ export default defineConfig(({ mode }) => {
     },
     preview: {
       port: 4173,
+      strictPort: true,
+      allowedHosts: true,
+      proxy: {
+        '/api': {
+          target: env.VITE_DEV_API_PROXY_TARGET || 'http://127.0.0.1:8000',
+          changeOrigin: true,
+        },
+        '/sitemap.xml': {
+          target: env.VITE_DEV_API_PROXY_TARGET || 'http://127.0.0.1:8000',
+          changeOrigin: true,
+        },
+        '/robots.txt': {
+          target: env.VITE_DEV_API_PROXY_TARGET || 'http://127.0.0.1:8000',
+          changeOrigin: true,
+        },
+      },
     },
     build: {
       sourcemap: true,

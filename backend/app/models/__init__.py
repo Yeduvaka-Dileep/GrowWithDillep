@@ -7,7 +7,8 @@ from .commerce import (
     WishlistItem,
 )
 from .engagement import (
-    Broadcast, Exam, ExamReminder, NotificationState, Prompt, PromptCategory, Review,
+    BlogPost, Broadcast, Exam, ExamReminder, JobPosting, NotificationState, Prompt,
+    PromptCategory, Review,
 )
 from .site import SITE_KEYS, LegalPage, SiteSetting
 from .user import (
@@ -17,8 +18,8 @@ from .user import (
 
 __all__ = [
     "ADMIN_ROLES", "EMPTY_PROFILE", "ROLE_PERMISSIONS", "SITE_KEYS", "AuditEntry", "AuthSession",
-    "Broadcast", "CartItem", "Category", "Coupon", "CouponRedemption", "Course", "CourseModule",
-    "Entitlement", "Exam", "ExamReminder", "LegalPage", "Lesson", "MediaAsset",
+    "BlogPost", "Broadcast", "CartItem", "Category", "Coupon", "CouponRedemption", "Course", "CourseModule",
+    "Entitlement", "Exam", "ExamReminder", "JobPosting", "LegalPage", "Lesson", "MediaAsset",
     "NotificationState", "OAuthIdentity", "OneTimeToken", "Order", "Payment", "Price", "Product",
     "Prompt", "PromptCategory", "ReferralClaim", "RefreshToken", "Review", "SavedDownload",
     "Section", "SiteSetting", "User", "UserBatch", "WishlistItem", "email_index",

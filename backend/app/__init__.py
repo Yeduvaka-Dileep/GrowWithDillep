@@ -10,7 +10,7 @@ from .config import INSTANCE_DIR, Config
 
 MODULES = (
     "auth", "account", "catalog", "library", "learning", "cart", "checkout", "cms", "careers",
-    "prompts", "reviews", "notifications", "admin", "bootstrap",
+    "blog", "jobs", "prompts", "reviews", "notifications", "admin", "bootstrap",
 )
 
 
@@ -60,6 +60,63 @@ def create_app(config: type[Config] | None = None) -> Flask:
     def health():
         db.session.execute(db.text("SELECT 1"))
         return jsonify({"status": "ok"})
+
+    @app.get("/robots.txt")
+    def robots_txt():
+        from flask import Response
+        site = app.config["SITE_URL"].rstrip("/")
+        body = (
+            "User-agent: *\n"
+            "Allow: /\n"
+            "Disallow: /admin/\n"
+            "Disallow: /api/\n"
+            "Disallow: /checkout\n"
+            "Disallow: /account\n"
+            f"Sitemap: {site}/sitemap.xml\n"
+        )
+        return Response(body, mimetype="text/plain", headers={"Cache-Control": "public, max-age=3600"})
+
+    @app.get("/sitemap.xml")
+    def sitemap_xml():
+        from xml.sax.saxutils import escape
+        from flask import Response
+        from .core.clock import iso
+        from .models import BlogPost, Course, JobPosting, LegalPage
+
+        site = app.config["SITE_URL"].rstrip("/")
+        urls: list[tuple[str, str | None, str, str]] = [
+            (f"{site}/", None, "daily", "1.0"),
+            (f"{site}/courses", None, "daily", "0.9"),
+            (f"{site}/jobs", None, "daily", "0.9"),
+            (f"{site}/blog", None, "daily", "0.9"),
+            (f"{site}/free-resources", None, "weekly", "0.8"),
+            (f"{site}/exams", None, "weekly", "0.8"),
+            (f"{site}/prompts", None, "weekly", "0.8"),
+        ]
+        for c in Course.query.filter_by(status="published").all():
+            if c.visibility != "hidden":
+                urls.append((f"{site}/courses/{c.slug}", None, "weekly", "0.8"))
+        for p in BlogPost.query.filter_by(status="published").all():
+            urls.append((f"{site}/blog/{p.slug}", iso(p.updated_at), "weekly", "0.8"))
+        for j in JobPosting.query.filter_by(status="published").all():
+            urls.append((f"{site}/jobs/{j.slug}", iso(j.updated_at), "daily", "0.8"))
+        for lp in LegalPage.query.all():
+            urls.append((f"{site}/legal/{lp.slug}", iso(lp.updated_at), "monthly", "0.3"))
+
+        items = []
+        for loc, lastmod, freq, prio in urls:
+            mod_tag = f"<lastmod>{escape(lastmod)}</lastmod>" if lastmod else ""
+            items.append(
+                f"<url><loc>{escape(loc)}</loc>{mod_tag}"
+                f"<changefreq>{freq}</changefreq><priority>{prio}</priority></url>"
+            )
+        xml = (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "\n".join(items)
+            + "\n</urlset>\n"
+        )
+        return Response(xml, mimetype="application/xml", headers={"Cache-Control": "public, max-age=600"})
 
     @app.after_request
     def security_headers(response):

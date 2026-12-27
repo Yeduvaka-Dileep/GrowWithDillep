@@ -1,6 +1,8 @@
 """Column types that behave the same on SQLite (local) and PostgreSQL (production)."""
 
-from datetime import UTC, datetime
+from datetime import datetime, timezone
+
+UTC = timezone.utc
 
 from sqlalchemy import JSON, DateTime
 from sqlalchemy.dialects.postgresql import JSONB

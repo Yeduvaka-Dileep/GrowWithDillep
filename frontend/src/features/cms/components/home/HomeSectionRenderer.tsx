@@ -6,6 +6,7 @@ import { GoalPickerBlock } from './GoalPickerBlock'
 import { HeroBlock } from './HeroBlock'
 import { HighlightsBlock } from './HighlightsBlock'
 import { ImageBannerBlock } from './ImageBannerBlock'
+import { JobNotificationsBlock } from './JobNotificationsBlock'
 import { LogosBlock } from './LogosBlock'
 import { PromoCarouselBlock } from './PromoCarouselBlock'
 import { RecommendedCoursesBlock } from './RecommendedCoursesBlock'
@@ -31,6 +32,8 @@ export function HomeSectionRenderer({ section }: { section: HomeSection }) {
       return <GoalPickerBlock section={section} />
     case 'upcoming_exams':
       return <UpcomingExamsBlock section={section} />
+    case 'job_notifications':
+      return <JobNotificationsBlock section={section} />
     case 'highlights':
       return <HighlightsBlock section={section} />
     case 'testimonials':

@@ -1,6 +1,7 @@
 export { useBreakpoint } from './useBreakpoint'
 export { useDebounce } from './useDebounce'
 export { setDocumentTitleSiteName, useDocumentTitle } from './useDocumentTitle'
+export { usePageMeta, type PageMetaOptions } from './usePageMeta'
 export { useNow } from './useNow'
 export { useAsyncMutation, type MutationResult } from './useAsyncMutation'
 export { useInView } from './useInView'

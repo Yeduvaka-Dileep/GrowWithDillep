@@ -52,7 +52,7 @@ M = TypeVar("M", bound=BaseModel)
 @lru_cache(maxsize=4)
 def _key_from(seed: bytes) -> ec.EllipticCurvePrivateKey:
     order = 0xFFFFFFFF00000000FFFFFFFFFFFFFFFFBCE6FAADA7179E84F3B9CAC2FC632551  # of P-256
-    return ec.derive_private_key(int.from_bytes(seed) % (order - 1) + 1, ec.SECP256R1())
+    return ec.derive_private_key(int.from_bytes(seed, "big") % (order - 1) + 1, ec.SECP256R1())
 
 
 def _private_key() -> ec.EllipticCurvePrivateKey:

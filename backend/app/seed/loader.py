@@ -21,9 +21,10 @@ from app.core.clock import iso, parse_iso, utcnow
 from app.core.passwords import hash_password
 from app.extensions import db
 from app.models import (
-    Broadcast, CartItem, Category, Coupon, CouponRedemption, Course, CourseModule, Entitlement,
-    Exam, ExamReminder, LegalPage, Lesson, Order, Price, Product, Prompt, PromptCategory, Review,
-    Section, SiteSetting, User, WishlistItem, email_index, make_referral_code,
+    BlogPost, Broadcast, CartItem, Category, Coupon, CouponRedemption, Course, CourseModule,
+    Entitlement, Exam, ExamReminder, JobPosting, LegalPage, Lesson, Order, Price, Product, Prompt,
+    PromptCategory, Review, Section, SiteSetting, User, WishlistItem, email_index,
+    make_referral_code,
 )
 
 DATA = Path(__file__).parent / "data"
@@ -132,6 +133,31 @@ def seed_base(delta: timedelta) -> None:
                 category_id=e["categoryId"], apply_starts_at=_date(e["applyStartsAt"]),
                 apply_ends_at=_date(e["applyEndsAt"]), exam_date=_date(e["examDate"]),
                 official_url=e["officialUrl"], course_id=e["courseId"], notes=e["notes"]))
+    for b in _shift(_load("blog_posts"), delta):
+        if db.session.get(BlogPost, b["id"]) is None:
+            pub = _date(b["publishedAt"]) or utcnow()
+            db.session.add(BlogPost(
+                id=b["id"], slug=b["slug"], title=b["title"], excerpt=b["excerpt"],
+                content=b["content"], category=b["category"], tags=b["tags"],
+                author_name=b["authorName"], reading_minutes=b["readingMinutes"],
+                related_course_slug=b.get("relatedCourseSlug"),
+                related_job_sector=b.get("relatedJobSector"), is_featured=b["isFeatured"],
+                status=b["status"], views=b.get("views", 0), published_at=pub,
+                created_at=pub, updated_at=pub))
+    for j in _shift(_load("jobs"), delta):
+        if db.session.get(JobPosting, j["id"]) is None:
+            posted = _date(j["postedAt"]) or utcnow()
+            db.session.add(JobPosting(
+                id=j["id"], slug=j["slug"], title=j["title"], organization=j["organization"],
+                sector=j["sector"], category=j["category"], job_type=j["jobType"],
+                work_mode=j["workMode"], location=j["location"], batches=j["batches"],
+                qualification=j["qualification"], experience=j["experience"],
+                salary_text=j["salaryText"], vacancies=j.get("vacancies"),
+                apply_url=j["applyUrl"], summary=j["summary"], description=j["description"],
+                tags=j["tags"], related_course_slug=j.get("relatedCourseSlug"),
+                posted_at=posted, deadline_at=_date(j["deadlineAt"]) or utcnow(),
+                is_featured=j["isFeatured"], status=j["status"], created_at=posted,
+                updated_at=posted))
     welcome = next(c for c in _load("demo/coupons") if c["code"] == "WELCOME20")
     if Coupon.query.filter_by(code="WELCOME20").first() is None:
         db.session.add(_coupon(_shift({**welcome, "redeemedBy": []}, delta)))

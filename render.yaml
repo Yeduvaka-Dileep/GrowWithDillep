@@ -1,0 +1,82 @@
+databases:
+  - name: growwithdillep-db
+    plan: free
+    databaseName: growwithdillep
+    user: growwithdillep
+
+services:
+  - type: web
+    name: growwithdillep-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    preDeployCommand: FLASK_APP=wsgi.py flask db upgrade && FLASK_APP=wsgi.py flask seed
+    startCommand: gunicorn -w 4 -k gthread --threads 8 -b 0.0.0.0:$PORT wsgi:app
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: APP_ENV
+        value: production
+      - key: FLASK_APP
+        value: wsgi.py
+      - key: DATABASE_URL
+        fromDatabase:
+          name: growwithdillep-db
+          property: connectionString
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: STAFF_2FA_REQUIRED
+        value: "false"
+      - key: ROOT_KEY_FILE
+        value: /etc/secrets/root.key
+      - key: JWT_PRIVATE_KEY_FILE
+        value: /etc/secrets/jwt_ed25519.pem
+      - key: PAYMENT_PROVIDER
+        value: mock
+      - key: GST_PERCENT
+        value: "18"
+      - key: EMAIL_PROVIDER
+        value: console
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PASSWORD_PEPPER
+        generateValue: true
+      - key: SITE_URL
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: SEED_ADMIN_NAME
+        value: Dileep
+      - key: SEED_ADMIN_EMAIL
+        sync: false
+      - key: SEED_ADMIN_PASSWORD
+        sync: false
+
+  - type: web
+    name: growwithdillep-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: 22.22.0
+    routes:
+      - type: rewrite
+        source: /api/*
+        destination: https://growwithdillep-api.onrender.com/api/*
+      - type: rewrite
+        source: /sitemap.xml
+        destination: https://growwithdillep-api.onrender.com/sitemap.xml
+      - type: rewrite
+        source: /robots.txt
+        destination: https://growwithdillep-api.onrender.com/robots.txt
+      - type: rewrite
+        source: /*
+        destination: /index.html
